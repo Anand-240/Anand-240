@@ -1,153 +1,49 @@
-# Hi 👋, I'm Anand Prakash Srivastava
+## Hey, I'm Anand
 
-<div align="center">
+I'm a third year CSE student at ABES Engineering College, Ghaziabad, and most of my time goes into Go, Kubernetes and the cloud native ecosystem. I contribute to CNCF projects and build things at hackathons when I need a break from reading other people's controllers.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+%7C+MERN+%26+Next.js;Smart+India+Hackathon+2025+Winner+%F0%9F%8F%86;Building+real-world+products+with+code;Open+Source+%7C+Cloud-Native+%7C+DevOps" alt="Typing SVG" />
+The part I enjoy most is figuring out how a system actually behaves versus how it's supposed to behave. That's what pulled me into open source in the first place.
 
-</div>
+Right now I'm going deeper into Kubernetes internals, with SIG Node as the area I want to contribute to properly.
 
----
+### Open source
 
-## 🙋‍♂️ About Me
+Merged work in CNCF projects, mostly Go, mostly fixes that came out of reading code closely:
 
-- 🎓 B.Tech CSE student at ABES Engineering College, Ghaziabad (2024-2028)
-- 🏆 Smart India Hackathon 2025 National Winner, selected among the national winners by the Ministry of Education, Govt. of India
-- ⭐ Top 20 at HCL GUVI Coding Challenge 2025
-- 💻 Full stack developer working with MERN, Next.js and Go, mostly building things that need to actually work in production, not just look good in a demo
-- ☁️ Comfortable with Docker, Kubernetes, AWS and CI/CD pipelines, learned a lot of this by breaking my own projects and fixing them
-- ⛓️ Been experimenting with Solidity smart contracts and IPFS for decentralized storage
-- 📚 Currently going deeper into distributed systems, Go microservices and cloud architecture
-- 🔐 Also do security research and bug bounty hunting on the side (HackerOne: `anandprakash24`)
+| Project | What I worked on |
+|---|---|
+| [CloudNativePG](https://github.com/cloudnative-pg/cloudnative-pg/pulls?q=is%3Apr+author%3AAnand-240) | TLS atomic write fix (backported to stable branches), a path traversal fix, and a memory leak in the kubectl plugin |
+| [Kmesh](https://github.com/kmesh-net/kmesh/pulls?q=is%3Apr+author%3AAnand-240) | 5 merged PRs, plus an MCP server prototype for issue #1800 |
+| [Antrea](https://github.com/antrea-io/antrea/pulls?q=is%3Apr+author%3AAnand-240) | NetworkPolicy logging fix |
+| [Karmada](https://github.com/karmada-io/karmada/pulls?q=is%3Apr+author%3AAnand-240) | Validation for external IPs in certificates |
+| urunc | Fixes around mount handling, pivot_root, TAP device cleanup and PID reuse |
 
----
+I was also a GSSoC'26 contributor with 10+ merged PRs, including a token bucket rate limiter in Go.
 
-## 🏆 Achievements
+### Things I've built
 
-<div align="center">
+**CampusOS** · Smart India Hackathon 2025, National Winner
+A college ERP with 10+ modules (admissions, attendance, exams, fees, hostel, library and more) and role based access for students, faculty and admins. Next.js, Node, MySQL, Prisma, Razorpay.
 
-[![SIH Winner](https://img.shields.io/badge/🏆_Smart_India_Hackathon_2025-National_Winner-FFD700?style=for-the-badge)](https://www.sih.gov.in/)
-[![HCL GUVI](https://img.shields.io/badge/⭐_HCL_GUVI_Challenge_2025-Top_20-0EA5E9?style=for-the-badge)](https://www.guvi.in/)
+**FarmTrace** · [live](https://farmtrace-bay.vercel.app/) · [code](https://github.com/Anand-240/farmtrace)
+Supply chain traceability for farm produce. Solidity contracts for on chain tracking, IPFS for documents, deployed on Kubernetes with a GitHub Actions pipeline that's run 100+ deployments.
 
-</div>
+**StoryForge AI** · HCL GUVI Coding Challenge 2025, Top 20 · [live](https://story-generator-ea63.vercel.app/) · [code](https://github.com/Anand-240/story-generator)
+Turns one prompt into a five scene illustrated story using the Gemini API, streamed so you watch it being written.
 
-- 🥇 National Winner, Smart India Hackathon 2025 (Ministry of Education, Govt. of India), competing against thousands of teams across the country
-- 🏅 Top 20, HCL GUVI Coding Challenge 2025, ABES Engineering College
+**VICE ID** · [live](https://viceid.vercel.app) · [code](https://github.com/Anand-240/VICE-ID)
+A GTA styled ID card maker built for Unlayer's React Image Editor challenge.
 
----
+### Tools I use
 
-## 🛠️ Tech Stack
+<p>
+  <img src="https://skillicons.dev/icons?i=go,kubernetes,docker,aws,linux,githubactions,nginx&theme=dark" alt="Go, Kubernetes, Docker, AWS, Linux, GitHub Actions, Nginx" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,express,postgres,mysql,mongodb,redis,prisma,solidity&theme=dark" alt="TypeScript, React, Next.js, Node.js, Express, PostgreSQL, MySQL, MongoDB, Redis, Prisma, Solidity" />
+</p>
 
-**Frontend**
+### Reach me
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+[LinkedIn](https://www.linkedin.com/in/anand-prakash-srivastava-36253b318/) · [Email](mailto:anandprakashsrivastava68@gmail.com)
 
-**Backend**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
-**Databases**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=flat-square&logo=Prisma&logoColor=white)
-
-**DevOps & Cloud**
-
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-**Blockchain**
-
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
-![IPFS](https://img.shields.io/badge/IPFS-65C2CB?style=flat-square&logo=ipfs&logoColor=white)
-
-**Tools**
-
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-![Razorpay](https://img.shields.io/badge/Razorpay-02042B?style=flat-square&logo=razorpay&logoColor=3395FF)
-
----
-
-## 🚀 Featured Projects
-
-### 🏆 CampusOS, College ERP System
-> SIH 2025 National Winner &nbsp;|&nbsp; Node.js · Express.js · MySQL · Prisma · React · Next.js · Tailwind · Razorpay
-
-A full-stack College ERP with 10+ modules covering admissions, attendance, timetable, exams, fee collection, hostel, library, transport and helpdesk, with role-based access for students, faculty and admins. Integrated Razorpay for payments and Nodemailer for institutional email automation.
-
----
-
-### 🤖 StoryForge AI, AI-Powered Story Generator
-> HCL GUVI Project · Top 20 &nbsp;|&nbsp; React · TypeScript · Node.js · Tailwind CSS · Google Gemini API
-
-An AI storytelling platform that uses the Gemini API to turn a single prompt into a 5-scene illustrated story, with streaming responses so you see it generate in real time.
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://story-generator-ea63.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/Anand-240/story-generator)
-
----
-
-### 🌾 FarmTrace, Blockchain Agri-Supply Chain
-> Personal Project · 2026 &nbsp;|&nbsp; Node.js · Solidity · IPFS · Docker · Kubernetes · GitHub Actions
-
-A blockchain-based farm supply chain traceability platform. Solidity smart contracts handle immutable on-chain produce tracking, IPFS stores documents in a decentralized way, and the whole thing runs on Kubernetes with 100+ automated CI/CD deployments so far.
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://farmtrace-bay.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/Anand-240/farmtrace)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Anand-240&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub Stats" />
-&nbsp;&nbsp;
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Anand-240&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anand-240&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" alt="Top Languages" />
-
-</div>
-
----
-
-## 🌐 Connect with Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anand-prakash-srivastava-36253b318/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anandprakashsrivastava68@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Anand-240)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://farmtrace-bay.vercel.app/)
-
-</div>
-
----
-
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=Anand-240&label=Profile%20views&color=0ea5e9&style=flat)
-
-</div>
+Happy to talk about Kubernetes, Go, or whatever you're building.
