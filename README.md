@@ -18,19 +18,22 @@ Merged work in CNCF projects, mostly Go, mostly fixes that came out of reading c
 | [Karmada](https://github.com/karmada-io/karmada/pulls?q=is%3Apr+author%3AAnand-240) | Validation for external IPs in certificates |
 | urunc | Fixes around mount handling, pivot_root, TAP device cleanup and PID reuse |
 
-I was also a GSSoC'26 contributor with 10+ merged PRs, including a token bucket rate limiter in Go.
+### Achievements
 
-I won a $100 prize in Mergetober for my open source contributions.
+- **Smart India Hackathon 2025** · National Winner with CampusOS
+- **Mergetober** · Won a $100 prize for open source contributions
+- **GSSoC'26** · Contributor with 10+ merged PRs, including a token bucket rate limiter in Go
+- **HCL GUVI Coding Challenge 2025** · Top 20 with StoryForge AI
 
 ### Things I've built
 
-**CampusOS** · Smart India Hackathon 2025, National Winner
+**CampusOS** · Smart India Hackathon 2025
 A college ERP with 10+ modules (admissions, attendance, exams, fees, hostel, library and more) and role based access for students, faculty and admins. Next.js, Node, MySQL, Prisma, Razorpay.
 
 **FarmTrace** · [live](https://farmtrace-bay.vercel.app/) · [code](https://github.com/Anand-240/farmtrace)
 Supply chain traceability for farm produce. Solidity contracts for on chain tracking, IPFS for documents, deployed on Kubernetes with a GitHub Actions pipeline that's run 100+ deployments.
 
-**StoryForge AI** · HCL GUVI Coding Challenge 2025, Top 20 · [live](https://story-generator-ea63.vercel.app/) · [code](https://github.com/Anand-240/story-generator)
+**StoryForge AI** · [live](https://story-generator-ea63.vercel.app/) · [code](https://github.com/Anand-240/story-generator)
 Turns one prompt into a five scene illustrated story using the Gemini API, streamed so you watch it being written.
 
 **AgentMesh** · ETHOnline 2026 · [live](https://agentmesh-sand.vercel.app) · [code](https://github.com/Swastik221/agentmesh)
