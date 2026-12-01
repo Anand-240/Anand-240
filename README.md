@@ -4,7 +4,7 @@ I'm a third year CSE student at ABES Engineering College, Ghaziabad, and most of
 
 The part I enjoy most is figuring out how a system actually behaves versus how it's supposed to behave. That's what pulled me into open source in the first place.
 
-Right now I'm going deeper into Kubernetes internals, with SIG Node as the area I want to contribute to properly.
+Right now I'm contributing to [Kubernetes](https://github.com/kubernetes/kubernetes), [Meshery](https://github.com/meshery/meshery) and [Kthena](https://github.com/volcano-sh/kthena) (under Volcano), and going deeper into Kubernetes internals, with SIG Node as the area I want to contribute to properly.
 
 ### Open source
 
@@ -19,6 +19,8 @@ Merged work in CNCF projects, mostly Go, mostly fixes that came out of reading c
 | urunc | Fixes around mount handling, pivot_root, TAP device cleanup and PID reuse |
 
 I was also a GSSoC'26 contributor with 10+ merged PRs, including a token bucket rate limiter in Go.
+
+I won a $100 prize in Mergetober for my open source contributions.
 
 ### Things I've built
 
