@@ -22,7 +22,6 @@ Merged work in CNCF projects, mostly Go, mostly fixes that came out of reading c
 
 - **Smart India Hackathon 2025** · National Winner with CampusOS
 - **Mergetober** · Won a $100 prize for open source contributions
-- **GSSoC'26** · Contributor with 10+ merged PRs, including a token bucket rate limiter in Go
 - **HCL GUVI Coding Challenge 2025** · Top 20 with StoryForge AI
 
 ### Things I've built
