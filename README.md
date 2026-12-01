@@ -33,8 +33,8 @@ Supply chain traceability for farm produce. Solidity contracts for on chain trac
 **StoryForge AI** · HCL GUVI Coding Challenge 2025, Top 20 · [live](https://story-generator-ea63.vercel.app/) · [code](https://github.com/Anand-240/story-generator)
 Turns one prompt into a five scene illustrated story using the Gemini API, streamed so you watch it being written.
 
-**VICE ID** · [live](https://viceid.vercel.app) · [code](https://github.com/Anand-240/VICE-ID)
-A GTA styled ID card maker built for Unlayer's React Image Editor challenge.
+**AgentMesh** · ETHOnline 2026 · [live](https://agentmesh-sand.vercel.app) · [code](https://github.com/Swastik221/agentmesh)
+A multiplayer workspace for humans and AI agents. Each teammate connects their own AI coding agent, agents propose and claim tasks, and anything left unclaimed gets auto-assigned. React, TypeScript, Vite, Express, Prisma, Postgres, in a pnpm + Turborepo monorepo.
 
 ### Tools I use
 
